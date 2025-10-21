@@ -1,0 +1,62 @@
+name: advance
+description: "A Book App"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^8.1.3
+  equatable: ^2.0.5
+  get_it: ^7.6.4
+  injectable: ^2.3.2
+  easy_localization: ^3.0.8
+  retrofit: ^4.7.2
+  dio: ^5.9.0
+  auto_route: ^10.1.2
+  loading_animation_widget: ^1.3.0
+  logger: ^2.6.1
+  freezed: ^3.2.3
+  freezed_annotation: ^3.1.0
+  overlay_support: ^2.1.0
+  pull_to_refresh: ^2.0.0
+  toastification: ^3.0.3
+  package_info_plus: ^9.0.0
+  url_launcher: ^6.3.2
+  gap: ^3.0.1
+  google_fonts: ^6.3.2
+  skeletonizer: ^2.1.0+1
+  cached_network_image: ^3.4.1
+  collection: ^1.19.1
+  flutter_svg: ^2.2.1
+  pinput: ^5.0.2
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.6
+  injectable_generator: ^2.4.1
+  flutter_gen_runner:
+  auto_route_generator: ^10.2.4
+  json_serializable: ^6.7.1
+  retrofit_generator: ^10.0.5
+
+flutter_gen:
+  output: lib/generated
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/localizations/
+    - assets/icons/
+    - assets/images/
+#    - assets/logo/
+
+
